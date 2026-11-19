@@ -1,4 +1,4 @@
-const API_URL = "https://leads-client.digiconseil.fr/v1/leads";
+const API_URL = "/api/leads"; // relais nginx du site vers https://leads.digiconseil.fr/v1/leads
 const SITE_KEY = "pk_live_14a35b1df077f694";
 
 export async function submitLead(form: string, fields: Record<string, string>) {
