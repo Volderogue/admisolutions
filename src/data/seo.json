@@ -1,0 +1,29 @@
+{
+  "nom": "Admin Solution",
+  "siteUrl": "https://adminsolution.fr",
+  "image": "/images/accueil.jpeg",
+  "pages": {
+    "/": {
+      "title": "Admin Solution - Assistance Administrative aux Entreprises",
+      "description": "Admin Solution - Externalisez tout votre administratif avec des professionnels. Simplifiez-vous la vie et concentrez-vous sur le développement de votre activité."
+    }
+  },
+  "organisation": {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://adminsolution.fr/#entreprise",
+    "name": "Admin Solution",
+    "url": "https://adminsolution.fr/",
+    "description": "Externalisez tout votre administratif avec des professionnels. Simplifiez-vous la vie et concentrez-vous sur le développement de votre activité.",
+    "telephone": "+33756854989",
+    "email": "contact@adminsolution.fr",
+    "image": "https://adminsolution.fr/images/accueil.jpeg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "53 rue de la République",
+      "postalCode": "78920",
+      "addressLocality": "Ecquevilly",
+      "addressCountry": "FR"
+    }
+  }
+}
