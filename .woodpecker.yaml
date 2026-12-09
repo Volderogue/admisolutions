@@ -24,6 +24,8 @@ steps:
       from_secret: harbor_ci_user
     password:
       from_secret: harbor_ci_password
+    build_args:   # dictionnaire : une liste « - CLE=valeur » est ignorée par le plugin
+      SITE_ENV: production
   when:
   - branch: main
 - name: web-preview
@@ -40,5 +42,7 @@ steps:
       from_secret: harbor_ci_user
     password:
       from_secret: harbor_ci_password
+    build_args:   # dictionnaire : une liste « - CLE=valeur » est ignorée par le plugin
+      SITE_ENV: preview
   when:
   - branch: preview

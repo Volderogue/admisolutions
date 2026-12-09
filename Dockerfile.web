@@ -3,6 +3,10 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm ci
 COPY . .
+# preview = préprod (robots.txt « Disallow », pages en noindex) ; production par défaut (comme le modèle de site).
+ARG SITE_ENV=production
+ENV SITE_ENV=$SITE_ENV
+# Construction + pré-rendu HTML des pages, sitemap.xml, robots.txt
 RUN npm run build
 
 FROM nginx:alpine

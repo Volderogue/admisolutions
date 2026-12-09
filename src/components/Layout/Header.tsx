@@ -129,7 +129,7 @@ const Header = ({ currentPage, onNavigate }: HeaderProps) => {
               <button
                 onClick={scrollToTarifs}
                 className={`font-medium transition-colors relative group ${
-                  currentPage === 'home' && window.location.hash === '#tarifs'
+                  currentPage === 'home' && (typeof window !== 'undefined' && window.location.hash) === '#tarifs'
                     ? 'text-admin-primary'
                     : 'text-gray-700 hover:text-admin-primary'
                 }`}
